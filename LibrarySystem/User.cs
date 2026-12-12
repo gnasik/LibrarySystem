@@ -93,7 +93,12 @@ namespace LibrarySystem
             return _userCount;
         }
 
+        public abstract string GetRole();
 
+        public virtual string GetInfo()
+        {
+            return $"[{GetRole()}] {FirstName} {LastName} (ID: {Id}) | Возраст: {Age} | Email: {Email} | Статус: {Status}";
+        }
 
     }
 }
